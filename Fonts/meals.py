@@ -1,0 +1,15 @@
+child = float (input("Enter the price of a child meal: "))
+adult = float(input("Enter the price of an adult meal: "))
+cookie = float (input("Enter the price of a cookie: "))
+toy = float (input ("Enter the price of a toy: "))
+num_child = int(input("Enter the number of children: "))
+num_adult = int(input("Enter the number of adults: "))
+num_cookie = int(input ("Enter the number of cookies: "))
+num_toy = int(input("Enter the number of toys: ") )
+tax_rate = float (input("Enter the sales tax rate (as a decimal): "))
+subtotal = (child * num_child) + (adult * num_adult) + (cookie * num_cookie) + (toy * num_toy)
+sales_tax = subtotal * tax_rate
+total = subtotal + sales_tax
+print (f"Subtotal: ${subtotal:.2f}")
+print(f"Sales Tax: ${sales_tax: 2f}")
+print(f"Total: ${total:.2f}")

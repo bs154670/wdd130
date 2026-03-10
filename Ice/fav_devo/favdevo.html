@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Favorite Devotionals</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-image">
+        <h1>My Favorite<br>Devotionals</h1>
+      </div>
+    </header>
+    <main>
+      <div class="content-box">
+        <!-- Add your devotional content here -->
+         <h2>Devotional List</h2>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>Speaker</th>
+      <th>Title</th>
+      <th>Location</th>
+      <th>Year</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gerrit W. Gong</td>
+      <td>No one sits alone</td>
+      <td>General Conference</td>
+      <td>October 2025</td>
+    </tr>
+    <tr>
+      <td>Dallin H. Oaks</td>
+      <td>The family-centered gospel of Jesus Christ</td>
+      <td>General Conference</td>
+      <td>October 2025</td>
+    </tr>
+    <tr>
+      <td>Dieter F. Uchtdorf</td>
+      <td>Jesus Christ is the strength of parents</td>
+      <td>General Conference</td>
+      <td>April 2023</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Add a New Devotional</h2>
+
+<form action="#" method="post">
+  <label for="title">Speaker:</label><br>
+  <input type="text" id="title" name="title" required><br><br>
+
+  <label for="author">Title:</label><br>
+  <input type="text" id="author" name="author" required><br><br>
+
+  <label for="theme">Location:</label><br>
+  <input type="text" id="theme" name="theme"><br><br>
+
+  <label for="rating">Year:</label><br>
+  <input type="number" id="rating" name="rating" min="1971" max="2025"><br><br>
+
+  <input type="submit" value="Submit">
+</form>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
